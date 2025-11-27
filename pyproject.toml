@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "hub-semantic-search-mcp"
+name = "iflow-mcp_hub-semantic-search-mcp"
 version = "0.1.0"
 description = "MCP server for semantic search of Hugging Face models and datasets"
 readme = "README.md"
